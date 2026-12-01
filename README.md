@@ -94,35 +94,7 @@ I am particularly interested in applying engineering principles and computationa
 
 ---
 
-## Featured Projects
 
-### 🏭 Industrial Process Optimization Studies
-
-Developing engineering analyses focused on identifying inefficiencies, discovering bottlenecks, and proposing improvement strategies.
-
-**Methodology:**
-
-```
-Problem Definition ----------------------->
-        
-Data Collection--------------------------->
-        
-Exploratory Analysis---------------------->
-        
-Performance Evaluation-------------------->
-        
-Optimization Recommendations
-```
-
----
-
-### 📊 Retail Operations Analytics
-
-A data-driven study analyzing operational performance indicators to identify improvement opportunities.
-
-**Tools:**
-
-Python • Pandas • Data Visualization
 
 **Focus:**
 
