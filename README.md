@@ -19,7 +19,7 @@
 
 ## Profile
 
-I am an **Industrial Engineering student at ENIT** interested in the intersection between:
+I am an **Industrial Engineering student @ ENIT** interested in the intersection between:
 
 * **Industrial Systems**
 * **Data Analytics**
